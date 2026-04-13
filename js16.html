@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function fun1(){
+            let n1 = parseInt(f1.n1.value);
+            let n2 = parseInt(f1.n2.value);
+            let res = n1 + n2;
+            f1.res.value = res;
+        }
+    </script>
+</head>
+<body>
+     <form action="" name="f1">
+        <table>
+            <tr>
+                <td>Num1:</td>
+                <td><input type="text" name="n1"></td>
+            </tr>
+            <tr>
+                <td>Num2:</td>
+                <td><input type="text" name="n2"></td>
+            </tr>
+            <tr>
+                <td>Res:</td>
+                <td><input type="text" name="res"></td>
+            </tr>
+            <tr>
+                <td>
+                    <button onclick="fun1()" type="button">Add</button>
+                </td>
+            </tr>
+
+        </table>
+     </form>
+</body>
+</html>

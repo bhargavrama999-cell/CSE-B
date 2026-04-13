@@ -1,0 +1,36 @@
+<!-- 
+wap to create a simple function called greet() 
+and call the function 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // function definition or body
+        // function with  argument and no return type
+        function greet(name,hours)
+        {
+              if(hours >=0 && hours <= 12){
+                document.writeln("Good Morning "+name);
+              }
+              else if(hours > 12 && hours <= 16){
+                document.writeln("Good Afternoon "+name);
+              }
+              else{
+                document.writeln("Good Evening "+name);
+              }
+        }
+    </script>
+</head>
+<body>
+      <script>
+         let d = new Date();
+         name = prompt("Enter name");
+         greet(name,d.getHours());
+
+      </script>
+</body>
+</html>

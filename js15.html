@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function factorial(){
+            let n = parseInt(f1.t1.value);
+            let f = 1;
+            for(let i=1; i<=n; i++)
+            {
+               f = f * i;
+            }
+            document.getElementById("output").innerHTML="The factorial of the given number is "+f;
+        }
+    </script>
+</head>
+<body>
+    <form action="" name="f1">
+        <input type="text" name="t1"> <br> <br>
+        <button type="button" onclick="factorial()">Factorial</button>
+    </form>
+    <p id="output">
+        Your output goes here
+    </p>
+      
+</body>
+</html>

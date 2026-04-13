@@ -1,0 +1,50 @@
+<!-- 
+ 
+looping statements:
+looping statement will print the block of statements no of times until
+the given conditon becomes false.
+1.while loop
+2. do while loop
+3. for loop
+4. for each loop(enhanced for loop)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,tr,td{
+            border:1px solid grey;
+            border-collapse: collapse;
+            padding:20px;
+            text-align: center;
+        }
+        table{
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+       <h3>Simple table display numbers</h3>
+        <script>
+            let n = parseInt(prompt("Enter any number"));
+            let i = 1;
+            let basecolor = 0x00FF00;
+            let step = 1;
+            document.writeln("<table><tr>")
+            while(i <= n){
+                let currentColor = (basecolor+(i*step)).toString(16).padStart(6,'0');
+                document.writeln("<td style='background-color:#"+currentColor+"'>"+i+"</td>");
+                if(i % 10 == 0)
+                {
+                document.writeln("<tr>");
+                }
+                i++;
+            }
+            document.writeln("</tr></table>")
+        </script>   
+    </body>
+</html>
+

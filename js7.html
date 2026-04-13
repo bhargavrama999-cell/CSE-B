@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let username = prompt("Enter the username");
+        let password = prompt("Enter the password");
+        let msg = "";
+        if (username == "pavan"){
+            if (password == "123456")
+            {
+                msg = "welocme to user "+username;       
+            }
+            else{
+                msg = "Please enter the valid password";
+            }
+        }
+        else{
+            msg = "Please enter the valid username";
+        }
+        document.writeln(msg);
+    </script>
+</body>
+</html>

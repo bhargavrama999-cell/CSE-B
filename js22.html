@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    function formValidation(){
+      let userphone = f1.userphone.value;
+      // Regular expression
+      let userphonereg = /^[9876]{1}[0-9]{9}$/;
+      const valid = userphonereg.test(userphone);
+      if(valid)
+      {
+        alert("Userphone is valid ");
+        return true;
+      }
+      else{
+        alert("Userphone is not valid");
+        return false;
+      }
+    }
+    </script>
+</head>
+<body>
+       <form action="" name="f1" onsubmit="return formValidation()">
+        <input type="text" name="userphone" placeholder="enter the user phone"> <br>
+        <input type="submit" value="submit">
+       </form>
+</body>
+</html>

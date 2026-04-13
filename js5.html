@@ -1,0 +1,38 @@
+<!--
+conditional statements:
+
+conditional statements control the flow of execution of statements 
+1. simple if
+2. if else 
+3. nested if else 
+4. else if ladder 
+5. switch statement
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+          let n = parseInt(prompt("Enter any number"));
+          let msg = "";
+          if (n>0)
+          {
+            msg = "The given number "+n+ " is positive number";
+          }
+          if(n < 0)
+          {
+            msg = "The give number "+n+" is negative number";
+          }
+          if(n == 0)
+          {
+            msg = "The give number "+n+" is equal to zero";
+          }
+          document.writeln(msg);
+    </script>
+</body>
+</html>

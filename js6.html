@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let name = prompt("Enter the name of the person");
+        let age = parseInt(prompt("Enter the age of the person "));
+        if (age >= 18){
+            document.writeln("The person "+name+" is eligible for voting");
+            document.body.style.backgroundColor="green";
+        }
+        else{
+            document.writeln("The person "+name +" is not eligible for voting");
+            document.body.style.backgroundColor="red";
+        }
+    </script>
+</body>
+</html>

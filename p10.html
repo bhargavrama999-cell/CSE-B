@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        h1{
+            color:cadetblue;
+            text-align: center;
+        }
+        h1 ~ p {
+            color:burlywood;
+            
+        }
+        p:hover{
+            color:brown;
+            font-size: 20px;
+            text-indent: 40px;
+            background-color: yellow;
+        }
+        
+        p::before {
+    content: "👉 ";
+}
+
+p::after {
+    content: " ✔";
+}
+p::first-line{
+    color:red;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 26px;
+}
+p::selection{
+    background-color: orange;
+}
+    </style>
+</head>
+<body>
+    
+    <h1>This is a simple heading</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maxime, corporis totam. Atque asperiores ducimus, suscipit culpa harum eos, in ullam impedit vel tenetur numquam. Fugit placeat quis quidem delectus aliquam.
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, vitae! Deleniti obcaecati, eaque quis rem ratione voluptatum quisquam excepturi esse ex omnis eveniet, exercitationem commodi. Inventore doloribus saepe voluptas dolorem!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, accusamus. Ipsa veniam aspernatur culpa itaque natus maiores laboriosam dolorem? Necessitatibus libero dicta asperiores ipsam eaque, aperiam officiis unde numquam nam?
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto inventore atque similique qui quas dicta minus. Corrupti, nisi ipsum! Eos dolore nemo sed placeat nisi assumenda vel? Officiis, consequuntur quisquam!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur ea nam recusandae autem aperiam aspernatur quod in nesciunt! Mollitia ad, perspiciatis rerum dolor consequuntur similique adipisci ullam et libero molestias.
+    </p>
+</body>
+</html>

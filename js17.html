@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+         let flag = 0;
+        function fun1(x){
+             
+            if(flag == 0)
+           {
+            
+              document.getElementById("img1").src="Images/Img1.jpg";
+              x.textContent="OFF";
+              flag = 1;
+           }
+           else{
+            document.getElementById("img1").src='Images/Img2.jpg';
+            x.textContent="ON";
+              flag = 0;
+
+           }
+
+        }
+    </script>
+</head>
+<body>
+       <h2>Dom Example</h2>
+       <img src="Images/Img2.jpg" alt="" width="200px" height="300px" id="img1"> <br> <br>
+       <button type="button" onclick="fun1(this)">ON</button>
+
+</body>
+</html>
